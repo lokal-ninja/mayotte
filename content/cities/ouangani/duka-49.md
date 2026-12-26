@@ -1,5 +1,5 @@
 ---
 title: "Duka"
 url: /ouangani/duka-49/
-shop: vêtements
+shop: commodité
 ---
